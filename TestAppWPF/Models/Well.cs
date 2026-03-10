@@ -1,5 +1,4 @@
-﻿namespace WellImport.Domain.Entities;
-
+﻿namespace TestAppWPF.Models;
 public sealed class Well
 {
     public string WellId { get; init; } = string.Empty;

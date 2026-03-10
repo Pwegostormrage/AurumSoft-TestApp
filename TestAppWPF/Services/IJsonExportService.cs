@@ -1,6 +1,6 @@
-﻿using WellImport.Domain.Models;
+﻿using TestAppWPF.Models;
 
-namespace WellImport.Application.Interfaces;
+namespace TestAppWPF.Interfaces;
 
 public interface IJsonExportService
 {

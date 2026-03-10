@@ -1,5 +1,6 @@
-﻿using WellImport.Application.Interfaces;
-using WellImport.Application.Models;
+﻿using TestAppWPF.Interfaces;
+using TestAppWPF.Models;
+using TestAppWPF.Services;
 
 namespace WellImport.Application.Services;
 

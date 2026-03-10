@@ -1,9 +1,9 @@
 ﻿using System.IO;
 using System.Text.Json;
-using WellImport.Application.Interfaces;
-using WellImport.Domain.Models;
+using TestAppWPF.Interfaces;
+using TestAppWPF.Models;
 
-namespace WellImport.Infrastructure.Json;
+namespace TestAppWPF.Json;
 
 public sealed class JsonExportService : IJsonExportService
 {

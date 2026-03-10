@@ -2,9 +2,10 @@
 using System.IO;
 using System.Windows;
 using Microsoft.Win32;
-using WellImport.Application.Interfaces;
+using TestAppWPF.Interfaces;
+using TestAppWPF.Models;
+using TestAppWPF.ViewModels;
 using WellImport.Application.Services;
-using WellImport.Domain.Models;
 
 namespace WellImport.Wpf.ViewModels;
 

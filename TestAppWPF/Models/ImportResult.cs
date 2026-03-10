@@ -1,6 +1,4 @@
-﻿using WellImport.Domain.Models;
-
-namespace WellImport.Application.Models;
+﻿namespace TestAppWPF.Models;
 
 public sealed class ImportResult
 {

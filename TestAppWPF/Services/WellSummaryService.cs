@@ -1,7 +1,6 @@
-﻿using WellImport.Domain.Entities;
-using WellImport.Domain.Models;
+﻿using TestAppWPF.Models;
 
-namespace WellImport.Application.Services;
+namespace TestAppWPF.Services;
 
 public sealed class WellSummaryService
 {

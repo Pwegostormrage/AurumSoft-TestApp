@@ -1,4 +1,4 @@
-﻿namespace WellImport.Domain.Models;
+﻿namespace TestAppWPF.Models;
 
 public sealed class ValidationError
 {

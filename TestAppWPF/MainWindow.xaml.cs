@@ -1,8 +1,9 @@
 ﻿using System.Windows;
-using WellImport.Application.Interfaces;
+using TestAppWPF.Interfaces;
+using TestAppWPF.Json;
+using TestAppWPF.Services;
 using WellImport.Application.Services;
 using WellImport.Infrastructure.Csv;
-using WellImport.Infrastructure.Json;
 using WellImport.Wpf.ViewModels;
 
 namespace WellImport.Wpf;

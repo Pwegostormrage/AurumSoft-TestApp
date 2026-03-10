@@ -1,7 +1,7 @@
 ﻿using System.Globalization;
 using System.IO;
-using WellImport.Application.Interfaces;
-using WellImport.Domain.Models;
+using TestAppWPF.Models;
+using TestAppWPF.Interfaces;
 
 namespace WellImport.Infrastructure.Csv;
 
