@@ -101,6 +101,50 @@ git clone https://github.com/your-username/well-import-wpf.git
 
 ---
 
+## Тесты
+
+В проекте добавлены unit-тесты для проверки ключевой бизнес-логики приложения.
+
+Покрыты следующие компоненты:
+
+- **WellSummaryService**
+  - расчет взвешенной средней пористости
+  - определение наиболее распространенной породы
+
+- **WellValidationService**
+  - проверка корректности интервалов
+  - проверка диапазона пористости
+  - обнаружение пересечения интервалов
+
+Тесты реализованы с использованием **xUnit**.
+
+### Запуск тестов через .NET CLI
+
+В корне решения выполните команду:
+
+```bash
+dotnet test
+```
+
+### Запуск тестов через Visual Studio
+
+1. Откройте решение **TestAppWPF.sln** в Visual Studio.
+2. В верхнем меню выберите:
+
+```
+Test → Test Explorer
+```
+
+3. В открывшемся окне **Test Explorer** нажмите:
+
+```
+Run All Tests
+```
+
+Visual Studio выполнит все тесты и покажет результат выполнения.
+
+---
+
 ## Пример результата JSON
 
 [
@@ -114,3 +158,4 @@ git clone https://github.com/your-username/well-import-wpf.git
     "mostCommonRock": "Sandstone"
   }
 ]
+
